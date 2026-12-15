@@ -21,7 +21,7 @@ Projekt: Geburtstags-Webapp für Yves (40, geb. 16.12.1986). Alles steckt in `in
 
 ## Technik
 
-- Torte: SVG + Canvas `#candles` (400×370), 40 Kerzen.
+- Torte: SVG + Canvas `#candles` (400×370), 40 Kerzen. Glasur-Tropfen sind feste Pfade (einmal per Skript erzeugt).
 - Spiel: Canvas `#game`, logische Breite 360, Höhe folgt dem Seitenverhältnis; Welt-y wächst nach unten, Ziel bei `GOAL = 6 × FLOOR`. Pausiert außerhalb des Sichtfelds.
 - Playfair Display hat Mediävalziffern: für Zahlen `font-variant-numeric: lining-nums` setzen.
 - `localStorage` nur in try/catch (Rekord `yvesBest`).

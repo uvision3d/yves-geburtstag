@@ -9,7 +9,7 @@ Einfach `index.html` im Browser öffnen. Für Neigungssensoren und Mikrofon am H
 ## Funktionen
 
 - **Startbildschirm** im Wecker-Stil („05:00“) mit Knopf „Snooze ist keine Option 💪“: Das eine Tippen gibt am Handy den Ton frei, das Ständchen startet sofort.
-- **High-Protein-Torte (zero carb) mit 40 Kerzen** (Canvas) in Dunkelblau und Gold, mit Nährwert-Etikett. Auspusten: Knopf 3 Sekunden halten oder nach „Mikrofon einschalten“ 1 Sekunde echt pusten. Zu früh losgelassen: Trickkerzen. Danach Jubel und Konfetti.
+- **High-Protein-Torte (zero carb) mit 40 Kerzen**: Schoko-Etage mit weißer Glasur, Vanille-Etage mit Schoko-Glasur, Sahnetupfer, Beeren, Goldperlen, goldener Tortenständer und Nährwert-Etikett. Auspusten: Knopf 3 Sekunden halten oder nach „Mikrofon einschalten“ 1 Sekunde echt pusten. Zu früh losgelassen: Trickkerzen. Danach Jubel und Konfetti.
 - **Neigung**: Flammen zeigen nach oben (`deviceorientation`) und wackeln beim Schütteln (`devicemotion`).
 - **Ständchen**: „Happy Birthday“ (gemeinfreie Melodie) per Web Audio mit deutschem Mitsingtext („lieber Yves“).
 - **Sticker** mit Yves als Karikatur (`yves-karikatur.webp`, von Gemini erzeugt, freigestellt), Kopf ragt über den Kreis.
