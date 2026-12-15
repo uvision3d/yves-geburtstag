@@ -145,7 +145,7 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
     <div>
       <h1 class="name">Yves<span>.</span></h1>
       <h2 class="age" id="ageLine">wird 40!</h2>
-      <p class="lead">Geboren an einem Dienstag im Dezember 1986. Disziplin, Löwenherz und jeden Morgen um 5 Uhr im Gym. Auf der Torte stehen 40 Kerzen – halte den Knopf 3 Sekunden gedrückt und puste sie alle aus. Wer zu früh loslässt, erlebt Trickkerzen.</p>
+      <p class="lead">Geboren an einem Dienstag im Dezember 1986. Disziplin, Löwenherz und jeden Morgen um 5 Uhr im Gym. Auf der Torte – high protein, zero carb – stehen 40 Kerzen: Halte den Knopf 3 Sekunden gedrückt und puste sie alle aus. Wer zu früh loslässt, erlebt Trickkerzen.</p>
       <div class="btns">
         <button id="hold" aria-describedby="wish"><span id="holdTxt">Halten zum Auspusten</span></button>
         <button class="ghost" id="relight">Neu anzünden</button>
@@ -170,7 +170,10 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
         <rect x="56.5" y="246" width="287" height="7" fill="url(#gold)"/>
         <g fill="#3b5592" opacity=".9"><circle cx="200" cy="268" r="2.4"/><circle cx="200" cy="281" r="2.4"/><circle cx="200" cy="294" r="2.4"/><circle cx="200" cy="307" r="2.4"/></g>
         <text x="128" y="304" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-weight="900" font-size="38" fill="url(#gold)" style="font-variant-numeric:lining-nums">40</text>
-        <text x="272" y="300" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="15" fill="#f0d27a" letter-spacing="2">YVES</text>
+        <text x="268" y="287" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="14" fill="#f0d27a" letter-spacing="1.5">HIGH PROTEIN</text>
+        <text x="268" y="306" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="14" fill="#f4f1ea" letter-spacing="1.5">ZERO CARB</text>
+        <!-- Nährwert-Etikett -->
+        <g transform="rotate(-8 38 300)"><rect x="6" y="272" width="68" height="54" rx="6" fill="#f4f1ea" stroke="#060b16" stroke-width="2"/><text x="40" y="287" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="8.5" fill="#0b1426">NÄHRWERTE</text><line x1="12" y1="291" x2="68" y2="291" stroke="#0b1426" stroke-width="1"/><text x="12" y="303" font-family="Manrope, sans-serif" font-weight="800" font-size="8.5" fill="#0b1426">Protein</text><text x="68" y="303" text-anchor="end" font-family="Manrope, sans-serif" font-weight="800" font-size="8.5" fill="#0b1426" style="font-variant-numeric:lining-nums">40 g</text><text x="12" y="317" font-family="Manrope, sans-serif" font-weight="800" font-size="8.5" fill="#0b1426">Carbs</text><text x="68" y="317" text-anchor="end" font-family="Manrope, sans-serif" font-weight="800" font-size="8.5" fill="#b8922a" style="font-variant-numeric:lining-nums">0 g</text></g>
         <ellipse cx="200" cy="226" rx="145" ry="22" fill="#1a2c55" stroke="#060b16" stroke-width="3"/>
         <!-- obere Etage: Creme mit Gold -->
         <rect x="100" y="160" width="200" height="70" rx="14" fill="url(#ckC)" stroke="#060b16" stroke-width="3"/>
@@ -178,7 +181,7 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
         <rect x="101.5" y="206" width="197" height="4" fill="#1a2c55"/>
         <ellipse cx="200" cy="160" rx="100" ry="15" fill="url(#gold)" stroke="#060b16" stroke-width="3"/>
       </svg>
-      <canvas id="candles" role="img" aria-label="Geburtstagstorte mit 40 brennenden Kerzen"></canvas>
+      <canvas id="candles" role="img" aria-label="High-Protein-Torte ohne Kohlenhydrate mit 40 brennenden Kerzen"></canvas>
       <div class="badge sticker" role="img" aria-label="Yves als Karikatur mit Muskeln und Protein-Shaker"><img src="yves-karikatur.webp" alt="" width="440" height="517"></div>
     </div>
   </div>
@@ -334,7 +337,27 @@ const quotes = [
   'Lieber Yves, 40 ist kein Alter, 40 ist eine neue Bestleistung. Herzlichen Glückwunsch!',
   'Vom Lager bis in die Chefetage – mit Löwenherz geht alles. Alles Gute zum 40., Yves!',
   'Herzlichen Glückwunsch, Yves! Möge dein Protein-Shake heute ausnahmsweise Sekt sein.',
-  'Lieber Yves, bleib so diszipliniert, wie du bist – aber heute ist Snoozen ausnahmsweise erlaubt.'
+  'Lieber Yves, bleib so diszipliniert, wie du bist – aber heute ist Snoozen ausnahmsweise erlaubt.',
+  'Lieber Yves, 40 Jahre – und noch immer der Erste im Gym und der Letzte, der aufgibt. Alles Gute!',
+  'Happy Birthday, Chef! Heute ist die einzige Besprechung auf der Agenda: Kuchen.',
+  'Lieber Yves, mit 40 fängt die Chefetage erst richtig an. Herzlichen Glückwunsch!',
+  'Alles Gute, Yves! Möge dein neues Lebensjahr so zuverlässig laufen wie eine perfekt geplante Tour.',
+  'Lieber Yves, du hast ein Löwenherz und Oberarme wie Gabelstapler-Gabeln. Happy Birthday!',
+  'Auf 40 Jahre Disziplin, Herz und Haltung – wir sind stolz, dich an unserer Seite zu haben, Yves.',
+  'Lieber Yves, wer sich so für seine Leute einsetzt wie du, hat heute jede Menge Glückwünsche verdient.',
+  'Herzlichen Glückwunsch zum 40., Yves! Die Ware ist geliefert: ein Jahr voller Glück, frei Haus.',
+  'Yves, heute bleibt der Wecker aus. Ausnahmsweise. Alles Liebe zum Geburtstag!',
+  'Lieber Yves, 40 ist das neue 30 – zumindest für jemanden, der um 5 Uhr schon Gewichte stemmt.',
+  'Happy Birthday, Yves! Auf viele weitere Jahre voller Energie, Erfolg und Protein.',
+  'Lieber Yves, deine Disziplin ist legendär – heute darfst du sie mal für ein zweites Stück Torte einsetzen.',
+  'Alles Gute, Yves! Wenn Führung ein Sport wäre, hättest du längst Gold.',
+  'Lieber Yves, auf dich ist Verlass – im Büro, im Gym und als Freund. Herzlichen Glückwunsch!',
+  'Yves, 40 Kerzen sind für dich nur ein Aufwärmsatz. Alles Gute zum Geburtstag!',
+  'Lieber Yves, möge dein Jahr so viele Höhepunkte haben wie ein voll beladenes Hochregal.',
+  'Herzlichen Glückwunsch, Yves! Bleib so, wie du bist: stark, klar und mit ganz viel Herz.',
+  'Happy Birthday, Yves! Heute zählen keine Kennzahlen – nur Kuchen, Freunde und gute Laune.',
+  'Lieber Yves, auf ein neues Lebensjahr ohne Staus, ohne Montage und ohne „Allen antworten“-Mails.',
+  'Alles Gute zum 40., Yves! Vom Lager bis zur Chefetage – und heute ganz oben auf der Gästeliste.'
 ];
 let qi = Math.floor(Math.random() * quotes.length);
 const showQ = () => { $('quote').textContent = quotes[qi]; $('copied').textContent = ''; };
