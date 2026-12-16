@@ -132,7 +132,7 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
 <div id="splash" class="pin" role="dialog" aria-modal="true" aria-labelledby="splashT">
   <div class="inner">
     <div class="badge"><img src="yves-karikatur.webp" alt="" width="440" height="517"></div>
-    <div class="clock" aria-hidden="true">05<i>:</i>00</div>
+    <div class="clock" aria-hidden="true">04<i>:</i>00</div>
     <h1 class="big" id="splashT">Yves wird <span>40!</span></h1>
     <button id="party">Snooze ist keine Option 💪</button>
     <p>mit Ständchen – Ton an 🎵</p>
@@ -145,7 +145,7 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
     <div>
       <h1 class="name">Yves<span>.</span></h1>
       <h2 class="age" id="ageLine">wird 40!</h2>
-      <p class="lead">Yves macht keine halben Sachen: morgens um fünf ins Gym, danach voller Einsatz im Job – und dabei immer mit Herz. Bald steht sogar die wichtigste Beförderung an: Papa! Zum&nbsp;40. gibt’s aber erst mal eine Torte ganz nach seinem Geschmack: viel Protein, null Kohlenhydrate. Halte den Knopf drei Sekunden gedrückt, um alle 40&nbsp;Kerzen auszupusten. Wer zu früh loslässt, bekommt es mit Trickkerzen zu tun.</p>
+      <p class="lead">Yves macht keine halben Sachen: um&nbsp;vier klingelt der Wecker, dann ab ins Gym, danach voller Einsatz im Job – und dabei immer mit Herz. Bald steht sogar die wichtigste Beförderung an: Papa! Zum&nbsp;40. gibt’s aber erst mal eine Torte ganz nach seinem Geschmack: viel Protein, null Kohlenhydrate. Halte den Knopf drei Sekunden gedrückt, um alle 40&nbsp;Kerzen auszupusten. Wer zu früh loslässt, bekommt es mit Trickkerzen zu tun.</p>
       <div class="btns">
         <button id="hold" aria-describedby="wish"><span id="holdTxt">Halten zum Auspusten</span></button>
         <button class="ghost" id="relight">Neu anzünden</button>
@@ -209,7 +209,7 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
     <h2>Countdown zum nächsten <em>Training</em></h2>
     <div class="rgrid">
       <div>
-        <div class="rbig" id="rClock">–<small>bis der Wecker um 05:00 klingelt</small></div>
+        <div class="rbig" id="rClock">–<small>bis der Wecker um 04:00 klingelt</small></div>
         <div class="rbar" aria-hidden="true"><i id="rBar"></i></div>
         <p class="note" id="rBarTxt"></p>
       </div>
@@ -288,7 +288,7 @@ const adult = new Date(2004, 11, 16);
 const trainings = ms => Math.max(0, (Date.now() - adult) / 6048e5 * 4);
 const stats = [
   ['days', 'Tage auf der Welt', ms => ms / 864e5],
-  ['five', 'Mal um 5 Uhr fürs Training aufgestanden', ms => trainings()],
+  ['five', 'Mal um 4 Uhr fürs Training aufgestanden', ms => trainings()],
   ['shake', 'Protein-Shakes', ms => trainings() * 1.5],
   ['beats', 'Löwenherz-Schläge', ms => ms / 6e4 * 70]
 ];
@@ -300,12 +300,12 @@ function tick(){
 tick(); updNext();
 setInterval(tick, 1000); setInterval(updNext, 60000);
 
-/* Wecker: Countdown bis 05:00 */
+/* Wecker: Countdown bis 04:00 */
 const fifty = new Date(2036, 11, 16);
 function updAlarm(){
   const n = new Date();
-  let next = new Date(n.getFullYear(), n.getMonth(), n.getDate(), 5, 0, 0);
-  if (n >= next) next = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 5, 0, 0);
+  let next = new Date(n.getFullYear(), n.getMonth(), n.getDate(), 4, 0, 0);
+  if (n >= next) next = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 4, 0, 0);
   const prev = new Date(next.getTime() - 864e5);
   const s = Math.max(0, Math.floor((next - n) / 1000));
   const pad = v => String(v).padStart(2, '0');
@@ -317,7 +317,7 @@ function updAlarm(){
 function updAlarmList(){
   const tr = Math.max(0, (fifty - Date.now()) / 6048e5 * 4);
   $('rList').innerHTML = [
-    ['Wecker', 'jeden Morgen 05:00'],
+    ['Wecker', 'jeden Morgen 04:00'],
     ['Trainings bis zum 50.', fmt(tr)],
     ['Protein-Shakes bis zum 50.', fmt(tr * 1.5)],
     ['Snooze gedrückt', '0 Mal']
@@ -338,7 +338,7 @@ $('tl').innerHTML = ev.map(e => `<li${e[3] ? ' class="me"' : ''}><time>${e[0]}</
 /* Rundmail-Glückwünsche */
 const quotes = [
   'Lieber Yves, 40 Jahre Disziplin, Löwenherz und Muskeln – alles Gute zum Geburtstag!',
-  'Happy Birthday, Yves! Wer um 5 Uhr schon trainiert, hat die 40 längst im Griff.',
+  'Happy Birthday, Yves! Wer um 4 Uhr schon trainiert, hat die 40 längst im Griff.',
   'Auf dich, Yves: Gesundheit, Kraft und ein Jahr, in dem jede Lieferung pünktlich ankommt.',
   'Lieber Yves, 40 ist kein Alter, 40 ist eine neue Bestleistung. Herzlichen Glückwunsch!',
   'Vom Lager bis in die Chefetage – mit Löwenherz geht alles. Alles Gute zum 40., Yves!',
@@ -353,7 +353,7 @@ const quotes = [
   'Lieber Yves, wer sich so für seine Leute einsetzt wie du, hat heute jede Menge Glückwünsche verdient.',
   'Herzlichen Glückwunsch zum 40., Yves! Die Ware ist geliefert: ein Jahr voller Glück, frei Haus.',
   'Yves, heute bleibt der Wecker aus. Ausnahmsweise. Alles Liebe zum Geburtstag!',
-  'Lieber Yves, 40 ist das neue 30 – zumindest für jemanden, der um 5 Uhr schon Gewichte stemmt.',
+  'Lieber Yves, 40 ist das neue 30 – zumindest für jemanden, der um 4 Uhr schon Gewichte stemmt.',
   'Happy Birthday, Yves! Auf viele weitere Jahre voller Energie, Erfolg und Protein.',
   'Lieber Yves, deine Disziplin ist legendär – heute darfst du sie mal für ein zweites Stück Torte einsetzen.',
   'Alles Gute, Yves! Wenn Führung ein Sport wäre, hättest du längst Gold.',
@@ -366,7 +366,7 @@ const quotes = [
   'Alles Gute zum 40., Yves! Vom Lager bis zur Chefetage – und heute ganz oben auf der Gästeliste.',
   'Lieber Yves, du warst schon immer früh wach – jetzt hat das endlich einen Grund. Alles Gute zum 40.!',
   'Vom Lager in die Chefetage – und bald ins Kinderzimmer. Die schönste Beförderung kommt noch!',
-  'Happy Birthday, Yves! Training um fünf war gestern – bald heißt es Fläschchen um drei.',
+  'Happy Birthday, Yves! Wecker um vier war gestern – bald heißt es Fläschchen um drei.',
   'Lieber Yves, 40 Jahre und bald Papa: Was für ein Jahr! Alles Liebe für euch.',
   'Herzlichen Glückwunsch, Yves! Dein Löwenherz bekommt bald ein kleines Löwenjunges.',
   'Lieber Yves, wer so viel Disziplin hat wie du, schafft auch Windeln im Akkord. Alles Gute!',
