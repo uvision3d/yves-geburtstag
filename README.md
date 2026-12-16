@@ -16,7 +16,7 @@ Einfach `index.html` im Browser öffnen. Für Neigungssensoren und Mikrofon am H
 - **Kennzahlen** (live): Tage, 5-Uhr-Trainings und Protein-Shakes (geschätzt), Löwenherz-Schläge.
 - **Countdown zum nächsten Training** um 05:00 (live) mit Trainings und Shakes bis zum 50.
 - **Mini-Game „Vom Lager in die Chefetage“** (Canvas, Hochspringen): von Palette zu Palette über Lager, Schichtleitung, Niederlassungsleitung, Regionalleitung, Geschäftsführung und Vorstand bis ins CEO-Büro. Steuerung: linke/rechte Hälfte gedrückt halten oder ←/→ (A/D). Förderbänder bewegen sich, Kartons geben nach. Gegner: „Allen antworten“-Mail, 7:30-Meeting, Excel-Monster, der Montag – von oben draufspringen erledigt sie. Protein-Shake = 6 s Buff-Modus (größer, höher springen, Gegner wegbuffen), Löwenherz = Extra-Leben. Rekord in `localStorage`.
-- **1986-Zeitleiste** und **Rundmail-Glückwünsche** (27 Sprüche) mit Kopieren-Knopf.
+- **1986-Zeitleiste** und **Rundmail-Glückwünsche** (35 Sprüche, einige zum baldigen Papa-Werden) mit Kopieren-Knopf.
 
 ## Gestaltung
 

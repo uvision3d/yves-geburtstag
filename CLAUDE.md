@@ -14,7 +14,7 @@ Projekt: Geburtstags-Webapp für Yves (40, geb. 16.12.1986). Alles steckt in `in
 - Name auf der Seite: **Yves** (das Repo hieß früher rico-geburtstag).
 - Chefetage-Look: Dunkelblau und Gold. **Kein Pastell**, nicht der Renn-Look von Gent.
 - Kein Firmenname und kein Logo, nur „Niederlassungsleiter in der Logistik“ (Seite ist öffentlich).
-- Yves: Niederlassungsleiter, geht frühmorgens um 5 Uhr zum Sport, große Disziplin, Löwenherz.
+- Yves: Niederlassungsleiter, geht frühmorgens um 5 Uhr zum Sport, große Disziplin, Löwenherz. Wird bald Papa (im Einleitungstext und in Rundmail-Sprüchen erwähnt).
 - Spiel „Vom Lager in die Chefetage“ – bewusst **ohne** „Team einsammeln“. Hindernisse sind Büro-Gegner, keine Mitarbeiter.
 - Ständchen nur über Startbildschirm/Knopf; nach dem Auspusten Jubel (ohne Rausch-Schicht), kein zweites Ständchen.
 - Auspusten: Knopf 3 s, Mikrofon 1 s.

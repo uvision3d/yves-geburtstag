@@ -145,7 +145,7 @@ footer{padding:28px max(5vw,16px);font-size:15px;text-align:center;text-wrap:bal
     <div>
       <h1 class="name">Yves<span>.</span></h1>
       <h2 class="age" id="ageLine">wird 40!</h2>
-      <p class="lead">Yves macht keine halben Sachen: morgens um fünf ins Gym, danach voller Einsatz im Job – und dabei immer mit Herz. Zum 40. gibt’s deshalb eine Torte ganz nach seinem Geschmack: viel Protein, null Kohlenhydrate. Halte den Knopf drei Sekunden gedrückt, um alle 40 Kerzen auszupusten. Wer zu früh loslässt, bekommt es mit Trickkerzen zu tun.</p>
+      <p class="lead">Yves macht keine halben Sachen: morgens um fünf ins Gym, danach voller Einsatz im Job – und dabei immer mit Herz. Bald steht sogar die wichtigste Beförderung an: Papa! Zum&nbsp;40. gibt’s aber erst mal eine Torte ganz nach seinem Geschmack: viel Protein, null Kohlenhydrate. Halte den Knopf drei Sekunden gedrückt, um alle 40&nbsp;Kerzen auszupusten. Wer zu früh loslässt, bekommt es mit Trickkerzen zu tun.</p>
       <div class="btns">
         <button id="hold" aria-describedby="wish"><span id="holdTxt">Halten zum Auspusten</span></button>
         <button class="ghost" id="relight">Neu anzünden</button>
@@ -363,7 +363,15 @@ const quotes = [
   'Herzlichen Glückwunsch, Yves! Bleib so, wie du bist: stark, klar und mit ganz viel Herz.',
   'Happy Birthday, Yves! Heute zählen keine Kennzahlen – nur Kuchen, Freunde und gute Laune.',
   'Lieber Yves, auf ein neues Lebensjahr ohne Staus, ohne Montage und ohne „Allen antworten“-Mails.',
-  'Alles Gute zum 40., Yves! Vom Lager bis zur Chefetage – und heute ganz oben auf der Gästeliste.'
+  'Alles Gute zum 40., Yves! Vom Lager bis zur Chefetage – und heute ganz oben auf der Gästeliste.',
+  'Lieber Yves, du warst schon immer früh wach – jetzt hat das endlich einen Grund. Alles Gute zum 40.!',
+  'Vom Lager in die Chefetage – und bald ins Kinderzimmer. Die schönste Beförderung kommt noch!',
+  'Happy Birthday, Yves! Training um fünf war gestern – bald heißt es Fläschchen um drei.',
+  'Lieber Yves, 40 Jahre und bald Papa: Was für ein Jahr! Alles Liebe für euch.',
+  'Herzlichen Glückwunsch, Yves! Dein Löwenherz bekommt bald ein kleines Löwenjunges.',
+  'Lieber Yves, wer so viel Disziplin hat wie du, schafft auch Windeln im Akkord. Alles Gute!',
+  'Alles Gute zum 40., Yves! Bald gibt es einen neuen Chef bei dir zu Hause – und der macht seine eigenen Regeln.',
+  'Lieber Yves, die beste Teamleitung deines Lebens wartet schon: das Familienteam. Herzlichen Glückwunsch!'
 ];
 let qi = Math.floor(Math.random() * quotes.length);
 const showQ = () => { $('quote').textContent = quotes[qi]; $('copied').textContent = ''; };
